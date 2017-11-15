@@ -36,3 +36,5 @@
 - [ ] ATBroker.exe
 - [ ] runscripthelper.exe
 - [ ] SyncAppvPublishing.exe
+- [ ] pcalua.exe
+- [ ] AppVLP.exe
