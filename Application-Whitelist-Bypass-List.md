@@ -1,4 +1,4 @@
-# GreatSCT Application Whitelist Bypass List
+# GreatSCT Payloads
 - [x] Rundll32.exe
 - [x] Regsvr32.exe
 - [x] Mshta.exe
